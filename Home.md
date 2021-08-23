@@ -1,3 +1,3 @@
 Welcome to the ku-polls wiki!
 
-[Vision statement](../../wiki/Vision_statement)
+[Vision statement](../../wiki/Vision-statement)
